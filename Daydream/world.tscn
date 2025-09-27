@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://cnxqiisspx5ur"]
+
+[ext_resource type="PackedScene" uid="uid://b0vyajfagc3qy" path="res://Daydream/player.tscn" id="1_erf51"]
+[ext_resource type="Script" uid="uid://cmc0o43xm3mdc" path="res://Daydream/player.gd" id="2_810r4"]
+
+[node name="World" type="Node2D"]
+position = Vector2(11, 3)
+
+[node name="Player" parent="." instance=ExtResource("1_erf51")]
+position = Vector2(538, 333)
+script = ExtResource("2_810r4")
